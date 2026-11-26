@@ -1,0 +1,13 @@
+{
+  "name": "war-room",
+  "version": "1.0.0",
+  "description": "A no-frills, ad-free online game of world conquest for friends.",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
